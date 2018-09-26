@@ -119,6 +119,7 @@ for option in singleItems2 {
 ```
 
 #### Custom View Cell with Image (Requires ViewRow from Community)
+`https://github.com/EurekaCommunity/ViewRow`
 ```swift
 form
     +++ Section() {
@@ -148,4 +149,3 @@ form
             cell.update()
         }
 ```
-
